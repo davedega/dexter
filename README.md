@@ -1,6 +1,6 @@
-# Dega Dexter
+# Dexter
 
-Dega Dexter is a provider-neutral conversational host. It owns plugin
+Dexter is a provider-neutral conversational host. It owns plugin
 discovery, intent routing, conversation sessions, and capability boundaries.
 Business behavior belongs in separately developed plugins.
 
@@ -294,4 +294,10 @@ profile collection, and retry messages in the plugin.
 make test
 make lint
 ```
+
+## License
+
+Dexter is licensed under the [MIT License](LICENSE). The bundled
+[Manrope font](src/dexter/web/fonts/LICENSE) and
+[Lucide icons](src/dexter/web/icons/LICENSE) retain their respective licenses.
 # dega-dexter
